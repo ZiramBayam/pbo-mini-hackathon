@@ -1,8 +1,8 @@
-# Mini Hackathon PBO
+# Object-Oriented Programming Mini Hackathon
 
-Proyek kolaboratif untuk latihan pemrograman berorientasi objek dalam C++. Repo berisi beberapa program terpisah untuk konsep class dan object, inheritance, encapsulation, serta polymorphism.
+A collaborative C++ exercise with separate programs for classes and objects, inheritance, encapsulation, and polymorphism.
 
-Kontribusi Ramzi mencakup [latihan inheritance](INHERITANCE.cpp) dan [latihan encapsulation](ENCAPABS.cpp). Kompilasi file secara terpisah karena masing-masing punya fungsi `main`:
+Ramzi contributed the [inheritance](INHERITANCE.cpp) and [encapsulation](ENCAPABS.cpp) exercises. Compile the files separately because each defines its own `main` function:
 
 ```bash
 g++ -std=c++17 INHERITANCE.cpp -o inheritance
